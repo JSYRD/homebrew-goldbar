@@ -1,9 +1,9 @@
 class Goldbar < Formula
   desc "Real-time gold price in macOS menu bar (RMB/g)"
   homepage "https://github.com/JSYRD/GoldBar"
-  url "https://github.com/JSYRD/GoldBar/releases/download/v0.0.1/GoldBar-0.0.1.dmg"
-  sha256 "b0484d35b42d07610bab0dc62f7c12344b325e73efefb3e1ec39492fc6647d99"
-  version "0.0.1"
+  url "https://github.com/JSYRD/GoldBar/releases/download/v0.0.2/GoldBar-0.0.2.dmg"
+  sha256 "791f091a88b0db2944f5d634e82a8e7a7e340efb1ef79c4f95eef3283354e0b4"
+  version "0.0.2"
   license "MIT"
 
   depends_on macos: :ventura
